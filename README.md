@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Nanditha 👋
 
-<!--
-**nanditha-07/nanditha-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Currently learning:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* C Programming
+* Data Structures & Algorithms
+* Python
+* Git & GitHub
+
+🚀 Projects:
+
+* Expense Tracker in C
+* AI Crop Recommendation System
+* Digital Clock (Python)
+
+🏆 Interests:
+
+* Hackathons
+* Software Development
+* Problem Solving
+* AI Applications
+
+📈 Current Goal:
+Build strong fundamentals, create meaningful projects, and grow as a developer.
+
+"Consistency beats intensity."
